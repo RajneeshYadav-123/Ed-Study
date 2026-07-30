@@ -1,0 +1,47 @@
+
+html,body {
+  overflow-x: hidden;
+}
+.homepage_bg{
+  background: url("../src/assets/Images/bghome.svg");
+}
+
+
+/* Hide number input spinners in Chrome, Safari, Edge, Opera */
+.no-spinner::-webkit-outer-spin-button,
+.no-spinner::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Hide number input spinners in Firefox */
+.no-spinner[type="number"] {
+  -moz-appearance: textfield;
+}
+
+  .section_heading {
+    @apply text-2xl font-bold text-richblack-5 lg:text-4xl;
+  } 
+
+
+  .spinner {
+   width: 56px;
+   height: 56px;
+   border-radius: 50%;
+   background: radial-gradient(farthest-side,#2fdfd9 94%,#0000) top/9px 9px no-repeat,
+          conic-gradient(#0000 30%,#2fdfd9);
+   -webkit-mask: radial-gradient(farthest-side,#0000 calc(100% - 9px),#000 0);
+   animation: spinner-c7wet2 1s infinite linear;
+}
+
+@keyframes spinner-c7wet2 {
+   100% {
+      transform: rotate(1turn);
+   }
+}
+
+@media (max-width: 767px) {
+  td::before {
+    display: none !important;
+  }
+}
